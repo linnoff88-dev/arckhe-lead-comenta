@@ -183,7 +183,7 @@
   </div>
   <div class="aviso">
     <h3>¿Y el mensaje automático por mensaje directo?</h3>
-    <p>Todavía no existe. lead-comenta no envía mensajes a nadie: tú (o alguien de tu equipo) abre el mensaje directo de quien comentó y pega el texto listo. Las opciones para automatizar el envío están descritas en el <a href="https://github.com/linnoff88-dev/lead-comenta/blob/main/DECISAO-DM.md" target="_blank" rel="noopener">DECISAO-DM.md</a> (en portugués) y todavía no se eligieron.</p>
+    <p>Todavía no existe. lead-comenta no envía mensajes a nadie: tú (o alguien de tu equipo) abre el mensaje directo de quien comentó y pega el texto listo. Las opciones para automatizar el envío están descritas en el <a href="https://github.com/linnoff88-dev/arckhe-lead-comenta/blob/main/DECISAO-DM.md" target="_blank" rel="noopener">DECISAO-DM.md</a> (en portugués) y todavía no se eligieron.</p>
   </div>
 </div></section>
 
@@ -227,10 +227,10 @@
     <p>Busca tu nombre de usuario de GitHub; aparecerá en pantalla. En el siguiente bloque, reemplaza <code>TU-USUARIO</code> por ese nombre. El primer comando crea tu repositorio (la carpeta del proyecto en GitHub), el segundo activa GitHub Pages y el tercero envía el proyecto.</p>
 <pre><span class="k">gh api</span> user -q .login</pre>
 <pre><span class="k">gh repo create</span> lead-comenta --public --source . --remote mio
-<span class="k">gh api</span> -X POST repos/TU-USUARIO/lead-comenta/pages -f build_type=workflow
+<span class="k">gh api</span> -X POST repos/TU-USUARIO/arckhe-lead-comenta/pages -f build_type=workflow
 <span class="k">git push</span> mio main</pre>
     <p>Por último, dile a la herramienta cuál es la dirección de tus páginas para que incluya el enlace correcto en las respuestas. Este <code>export</code> es válido hasta que cierres la terminal; para no repetirlo, pega la misma línea al final del archivo <code>~/.bashrc</code> (en Mac, <code>~/.zshrc</code>).</p>
-<pre><span class="k">export</span> LEAD_BASE_URL=<span class="s">https://TU-USUARIO.github.io/lead-comenta/paginas</span></pre>
+<pre><span class="k">export</span> LEAD_BASE_URL=<span class="s">https://TU-USUARIO.github.io/arckhe-lead-comenta/paginas</span></pre>
     <p>Tu copia incluye el ejemplo <code>AGENTE</code> de ARCKHÉ, que sigue apuntando a la dirección de ARCKHÉ. Puedes dejarlo como referencia o borrar la carpeta <code>paginas/agente</code> y el fragmento <code>"AGENTE"</code> del archivo <code>palavras.json</code>.</p>
   </div></div>
 
@@ -258,7 +258,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Publica</h3>
-    <p>Envía la página a tu copia en GitHub. Queda publicada en aproximadamente 1 minuto (la primera vez puede tardar unos minutos; el progreso aparece en la pestaña Actions de tu repositorio), en <code>https://TU-USUARIO.github.io/lead-comenta/paginas/prompt/</code>.</p>
+    <p>Envía la página a tu copia en GitHub. Queda publicada en aproximadamente 1 minuto (la primera vez puede tardar unos minutos; el progreso aparece en la pestaña Actions de tu repositorio), en <code>https://TU-USUARIO.github.io/arckhe-lead-comenta/paginas/prompt/</code>.</p>
 <pre><span class="k">git add</span> -A
 <span class="k">git commit</span> -m <span class="s">"guia PROMPT"</span>
 <span class="k">git push</span> mio main</pre>
