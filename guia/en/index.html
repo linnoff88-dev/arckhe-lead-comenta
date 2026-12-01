@@ -1,32 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>lead-comenta — from “comment WORD” to your free guide page</title>
 <meta name="description" content="A tool that turns the “comment WORD” invitation in your post into a free resource page on GitHub Pages, with replies ready for the comment, direct message, and story.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn:not(.ghost), body.light .step .b{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn:not(.ghost), body.light .step .b{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -89,13 +90,13 @@
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .cpw{position:relative}
   .cpw pre{padding-right:78px}
-  .cpb{position:absolute;top:8px;right:8px;background:var(--amb);color:#1a1206;border:0;border-radius:8px;font:600 .75rem Sora,sans-serif;padding:.4em .7em;cursor:pointer}
-  body.light .cpb{background:#FACC15}
+  .cpb{position:absolute;top:8px;right:8px;background:var(--amb);color:#0a0a14;border:0;border-radius:8px;font:600 .75rem Sora,sans-serif;padding:.4em .7em;cursor:pointer}
+  body.light .cpb{background:#6C67BD}
   @media(max-width:620px){#guia pre,#pre pre{white-space:pre-wrap;overflow-wrap:anywhere}}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .step ul{color:var(--mut);margin:.2em 0 .7em;padding-left:1.2em}
@@ -131,7 +132,7 @@
     <a class="sec" href="#roadmap">Limits</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/lead-comenta" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-lead-comenta" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -144,10 +145,10 @@
       <p class="lead">You choose the word, the topic, and where the content comes from. The tool publishes a free resource page and prepares replies you can paste into the comment, direct message, and story.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/lead-comenta" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-lead-comenta" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="lead-comenta banner: a comment becomes a guide"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="lead-comenta banner: a comment becomes a guide"></figure>
   </div>
 </header>
 
@@ -160,7 +161,7 @@
   <span class="chip">What it is</span>
   <h2>Your free resource, ready before you post</h2>
   <p class="sub">One page per word, with checked content and written replies. You just review and respond.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="The six steps: word, source, guide with 4 to 7 steps, published page, ready-made replies, and you respond" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The six steps: word, source, guide with 4 to 7 steps, published page, ready-made replies, and you respond" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📄 One page per word</h3><p>Each word gets its own address, such as <code>.../paginas/agente/</code>: a title, who it’s for, 4 to 7 steps, one caution, and a link to the full resource. It works well on a phone and has a copy button for sample text.</p></div>
     <div class="card"><h3>🔒 Only what’s in the source</h3><p>Claude writes the guide using only what’s on the page or in the file you provided. It doesn’t make up numbers or tools. If the source has little content, the guide will be short. You review it before publishing.</p></div>
@@ -206,7 +207,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download the project and try it</h3>
     <p>Download the tool and list the words that already exist. If you see the <code>AGENTE</code> line (the included example), it’s working.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/lead-comenta</span> ~/lead-comenta
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-lead-comenta</span> ~/lead-comenta
 <span class="k">cd</span> ~/lead-comenta
 <span class="k">python3</span> lead.py lista</pre>
   </div></div>
@@ -274,7 +275,7 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Example</span>
   <h2>The page for the word AGENTE</h2>
-  <p class="sub">Topic: “6 boring tasks an AI agent can already do for you (small business),” using a free ARCKHÉ kit as the source. The tool produced a 6-step guide. <a href="https://linnoff88-dev.github.io/arckhe-/paginas/agente/" target="_blank" rel="noopener">Open the page</a>.</p>
+  <p class="sub">Topic: “6 boring tasks an AI agent can already do for you (small business),” using a free ARCKHÉ kit as the source. The tool produced a 6-step guide. <a href="https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/agente/" target="_blank" rel="noopener">Open the page</a>.</p>
   <div class="ex">
     <figure><img src="../assets/exemplo-pc.jpg" alt="AGENTE guide page on a computer: title, who it’s for, and the first steps" loading="lazy"><figcaption>On a computer: the word label, title, who it’s for, and numbered steps.</figcaption></figure>
     <figure><img src="../assets/exemplo-celular.jpg" alt="AGENTE guide page on a phone, with the copy button on the first step" loading="lazy"><figcaption>On a phone, as someone opens it from a direct message.</figcaption></figure>
@@ -285,7 +286,7 @@ Te mandei no direct! Se nêo chegar, me chama por lá com AGENTE.
 
 <span class="c">## Mensagem direta (DM)</span>
 Oi! Aqui está o guia grátis que você pediu: **Seu primeiro agente de IA na empresa, passo a passo**
-https://linnoff88-dev.github.io/arckhe-/paginas/agente/
+https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/agente/
 Sêo 6 passos curtos. Qualquer dúvida, responde aqui.
 
 <span class="c">## Story (texto)</span>
@@ -305,7 +306,7 @@ Quem comentou AGENTE: o guia já está no seu direct. Ainda nêo comentou? Vai n
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Claude Code (subscription)</div><div class="pill">GitHub Pages</div>
     <p style="margin-top:18px">lead-comenta · MIT license ·
-      <a href="https://github.com/linnoff88-dev/lead-comenta">linnoff88-dev/lead-comenta</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-lead-comenta">linnoff88-dev/lead-comenta</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

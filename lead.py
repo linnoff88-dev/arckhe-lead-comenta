@@ -2,13 +2,13 @@
 """lead-comenta — "comenta PALAVRA que eu te mando o guia": a página do guia grátis e as respostas prontas.
 
 Uso:
-  python3 lead.py nova AGENTE --tema "6 tarefas chatas que um agente faz" --fonte https://linnoff88-dev.github.io/arckhe-/guia/
+  python3 lead.py nova AGENTE --tema "6 tarefas chatas que um agente faz" --fonte https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/
   python3 lead.py nova AGENTE --tema "..." --fonte notas.md --link-final https://ARCKHÉ AI/curso
   python3 lead.py lista                       # palavras já criadas e o link de cada uma
   python3 lead.py resposta AGENTE             # texto pronto para responder o comentário e a mensagem direta
 
 Gera paginas/<palavra>/index.html (página única, sem build) + paginas/<palavra>/respostas.md e registra em palavras.json.
-Publicar = git push (GitHub Pages serve https://linnoff88-dev.github.io/arckhe-/paginas/<palavra>/).
+Publicar = git push (GitHub Pages serve https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/<palavra>/).
 O texto do guia é escrito pelo claude -p (assinatura) SÓ a partir da fonte dada; nada inventado.
 Enviar a mensagem para quem comentou NêO é feito aqui (ver DECISAO-DM.md).
 """
@@ -25,7 +25,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 REG = RAIZ / "palavras.json"
-BASE_URL = os.environ.get("LEAD_BASE_URL", "https://linnoff88-dev.github.io/arckhe-/paginas")
+BASE_URL = os.environ.get("LEAD_BASE_URL", "https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas")
 
 
 def registro():
@@ -76,7 +76,7 @@ def pagina(palavra, g):
 <title>{e(g['titulo'])} — guia grátis ARCKHÉ</title><meta name="description" content="{e(g['subtitulo'])}">
 <style>
 @font-face{{font-family:Sora;font-weight:100 800;src:url(../../assets/Sora.ttf)}}
-:root{{--bg:#0c0c10;--card:#15151c;--line:#2a2a35;--ink:#f5f5f7;--mut:#aab4c3;--brand:#FACC15;--brand-ink:#1a1206}}
+:root{{--bg:#0a0a14;--card:#15151c;--line:#2a2a35;--ink:#f5f5f7;--mut:#aab4c3;--brand:#FACC15;--brand-ink:#1a1206}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif}}
 main{{max-width:760px;margin:0 auto;padding:36px 20px 60px}}.tag{{display:inline-block;background:var(--brand);color:var(--brand-ink);font:800 .8rem Sora,sans-serif;letter-spacing:.08em;padding:.35em .8em;border-radius:999px}}
 h1{{font:800 clamp(1.9rem,6vw,2.7rem)/1.1 Sora,sans-serif;margin:16px 0 8px}}.sub{{color:var(--mut);font-size:1.1rem;margin:0 0 6px}}.para{{color:var(--mut);font-size:.95rem}}

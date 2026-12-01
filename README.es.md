@@ -1,6 +1,6 @@
 # lead-comenta
 
-[![lead-comenta: comentario se convierte en guía](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![lead-comenta: comentario se convierte en guía](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,19 +10,19 @@ lead-comenta crea la página de la «guía gratis» que prometes cuando dices «
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/es/**
 
 ## Usar
 
 ```bash
 cd ~/projetos/lead-comenta
-python3 lead.py nova AGENTE --tema "6 tareas molestas que hace un agente" --fonte https://linnoff88-dev.github.io/arckhe-/guia/
+python3 lead.py nova AGENTE --tema "6 tareas molestas que hace un agente" --fonte https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/
 python3 lead.py lista              # palabras y enlaces
 python3 lead.py resposta AGENTE    # textos listos para responder
 git add -A && git commit -m "guia AGENTE" && git push   # la página se publica
 ```
 
-Página: `https://linnoff88-dev.github.io/arckhe-/paginas/<palavra>/` · ejemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-/paginas/agente/).
+Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/<palavra>/` · ejemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/agente/).
 
 ## El proceso, de principio a fin
 
