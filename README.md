@@ -1,6 +1,6 @@
 # lead-comenta
 
-[![lead-comenta: comentário vira guia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/)
+[![lead-comenta: comentário vira guia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
