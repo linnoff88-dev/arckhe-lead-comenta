@@ -1,6 +1,6 @@
 # lead-comenta
 
-[![lead-comenta: comment becomes a guide](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/en/)
+[![lead-comenta: comment becomes a guide](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/)](https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -22,7 +22,7 @@ python3 lead.py resposta AGENTE    # ready-to-use reply texts
 git add -A && git commit -m "guia AGENTE" && git push   # the page goes live
 ```
 
-Page: `https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/<palavra>/` · example: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/agente/).
+Page: `https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/<palavra>/` · example: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/agente/).
 
 ## The process, from start to finish
 
