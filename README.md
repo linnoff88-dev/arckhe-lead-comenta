@@ -22,7 +22,7 @@ python3 lead.py resposta AGENTE    # textos prontos para responder
 git add -A && git commit -m "guia AGENTE" && git push   # a página vai ao ar
 ```
 
-Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/<palavra>/` · exemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/agente/).
+Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/<palavra/>/` · exemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/agente/).
 
 ## O processo, do início ao fim
 
@@ -31,7 +31,7 @@ Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/<palavra>/
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Palavra + tema | vem do carrossel-arckhe, do r7ex ou do Nei | 🧠 |
-| 2 | Fonte | página do https://linnoff88-dev.github.io/arckhe-lead-comenta/guia do projeto ou arquivo .md com o conteúdo | 🧠 |
+| 2 | Fonte | página do https://linnoff88-dev.github.io/arckhe-lead-comenta/guia/ do projeto ou arquivo .md com o conteúdo | 🧠 |
 | 3 | Guia | `lead.py nova PALAVRA --tema … --fonte …` → texto só da fonte | 🤖 |
 | 4 | Página + respostas | `paginas/<palavra>/index.html` e `respostas.md`; registro em `palavras.json` | ⚙️ |
 | 5 | Publicar | `git push` → GitHub Pages | ⚙️ |

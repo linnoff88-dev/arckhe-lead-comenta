@@ -22,7 +22,7 @@ python3 lead.py resposta AGENTE    # textos listos para responder
 git add -A && git commit -m "guia AGENTE" && git push   # la página se publica
 ```
 
-Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/arckhe-/paginas/<palavra>/` · ejemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/agente/).
+Página: `https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/<palavra/>/` · ejemplo: [AGENTE](https://linnoff88-dev.github.io/arckhe-lead-comenta/paginas/agente/).
 
 ## El proceso, de principio a fin
 
